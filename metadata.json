@@ -1,0 +1,11 @@
+{
+  "name": "AgriShield AI",
+  "description": "Advanced agricultural assistant for crop disease detection and plant health analysis using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Analysis",
+    "Agricultural Diagnostics"
+  ]
+}
